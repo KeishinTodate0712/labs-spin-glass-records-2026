@@ -1,6 +1,8 @@
 # 68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)
 
-**Discoverer / Author**: **Keishin Todate（戸舘 慧信）** · GitHub: [@KeishinTodate0712](https://github.com/KeishinTodate0712) · Date: 2026-12-05
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863649.svg)](https://doi.org/10.5281/zenodo.24863649)
+
+**Discoverer / Author**: **Keishin Todate（戸舘 慧信）** · GitHub: [@KeishinTodate0712](https://github.com/KeishinTodate0712) · Date: 2026-12-05 · Zenodo DOI: [`10.5281/zenodo.24863649`](https://doi.org/10.5281/zenodo.24863649) (v1.0.0: [`10.5281/zenodo.24863650`](https://doi.org/10.5281/zenodo.24863650))
 
 ![Merit Factor Frontier](assets/labs_merit_factor_frontier.png)
 
@@ -214,17 +216,19 @@ All solvers were developed and executed on a single workstation (**AMD Ryzen 9 5
 If you use these verified sequences, audited baselines, or solvers in research, please cite:
 
 ```bibtex
-@misc{todate2026labs68,
+@dataset{todate2026labs68,
   author       = {Todate, Keishin},
   title        = {68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)},
   year         = {2026},
   month        = dec,
-  howpublished = {\url{https://github.com/KeishinTodate0712/labs-spin-glass-records-2026}},
-  note         = {Pure-integer verified dataset, literature audit, and CUDA/C++ solvers}
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24863649},
+  url          = {https://doi.org/10.5281/zenodo.24863649}
 }
 ```
 
-Metadata is also provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+Metadata is also provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Zenodo archive: [zenodo.org/records/24863650](https://zenodo.org/records/24863650).
 
 ---
 

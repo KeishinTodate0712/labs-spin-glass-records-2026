@@ -4,6 +4,14 @@ type: dataset
 title: "68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)"
 version: "1.0.0"
 date-released: "2026-12-05"
+doi: "10.5281/zenodo.24863649"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24863649"
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24863650"
+    description: "Zenodo version 1.0.0 archive"
 authors:
   - family-names: "Todate"
     given-names: "Keishin"
