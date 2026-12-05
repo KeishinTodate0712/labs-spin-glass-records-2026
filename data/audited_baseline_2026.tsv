@@ -1,0 +1,554 @@
+# L	best_E	best_F	source
+121	844	8.673578	git_labs/2004-Knauer-original.txt
+122	885	8.409040	git_labs/2004-Knauer-original.txt
+123	893	8.470885	git_labs/2004-Knauer-original.txt
+124	922	8.338395	git_labs/2004-Knauer-original.txt
+125	846	9.234634	git_labs/2004-Knauer-original.txt
+126	875	9.072000	git_labs/2004-Knauer-original.txt
+127	887	9.091883	git_labs/2004-Knauer-original.txt
+128	932	8.789700	git_labs/2004-Knauer-original.txt
+129	920	9.044022	git_labs/2004-Knauer-original.txt
+130	945	8.941799	git_labs/2004-Knauer-original.txt
+131	913	9.398138	git_labs/2004-Knauer-original.txt
+132	1014	8.591716	git_labs/2004-Knauer-original.txt
+133	1010	8.756931	git_labs/2004-Knauer-original.txt
+134	1063	8.445908	git_labs/2004-Knauer-original.txt
+135	1027	8.872931	git_labs/2004-Knauer-original.txt
+136	1076	8.594796	git_labs/2004-Knauer-original.txt
+137	1052	8.920627	git_labs/2004-Knauer-original.txt
+138	1117	8.524620	git_labs/2004-Knauer-original.txt
+139	1133	8.526478	git_labs/2004-Knauer-original.txt
+140	1178	8.319185	git_labs/2004-Knauer-original.txt
+141	1126	8.828153	git_labs/2004-Knauer-original.txt
+142	1235	8.163563	git_labs/2004-Knauer-original.txt
+143	1191	8.584803	git_labs/2004-Knauer-original.txt
+144	1248	8.307692	git_labs/2004-Knauer-original.txt
+145	1208	8.702401	git_labs/2004-Knauer-original.txt
+146	1273	8.372349	git_labs/2004-Knauer-original.txt
+147	1265	8.541107	git_labs/2004-Knauer-original.txt
+148	1298	8.437596	git_labs/2004-Knauer-original.txt
+149	1218	9.113711	git_labs/2004-Knauer-original.txt
+150	1279	8.795934	git_labs/2004-Knauer-original.txt
+151	1275	8.941569	git_labs/2016-labs-skew.txt
+152	1388	8.322767	git_labs/2004-Knauer-original.txt
+153	1340	8.734701	git_labs/2004-Knauer-original.txt
+154	1429	8.298111	git_labs/2004-Knauer-original.txt
+155	1437	8.359429	git_labs/2004-Knauer-original.txt
+156	1438	8.461752	git_labs/2004-Knauer-original.txt
+157	1366	9.022328	git_labs/2004-Knauer-original.txt
+158	1467	8.508521	git_labs/2004-Knauer-original.txt
+159	1439	8.784225	git_labs/2004-Knauer-original.txt
+160	1504	8.510638	git_labs/2004-Knauer-original.txt
+161	1520	8.526645	git_labs/2004-Knauer-original.txt
+162	1585	8.278864	git_labs/2004-Knauer-original.txt
+163	1529	8.688358	git_labs/2016-labs-skew.txt
+164	1594	8.436637	git_labs/2004-Knauer-original.txt
+165	1474	9.235075	git_labs/2004-Knauer-original.txt
+166	1591	8.659962	git_labs/2004-Knauer-original.txt
+167	1563	8.921625	git_labs/2016-labs-skew.txt
+168	1724	8.185615	git_labs/2004-Knauer-original.txt
+169	1532	9.321475	git_labs/2016-labs-skew.txt
+170	1773	8.150028	git_labs/2004-Knauer-original.txt
+171	1669	8.760036	arXiv:2210.15962 Table 1
+172	1634	9.052632	arXiv:2206.12070 new column
+173	1598	9.364518	git_labs/2016-labs-skew.txt
+174	1907	7.938123	git_labs/2004-Knauer-original.txt
+175	1687	9.076763	git_labs/2016-labs-skew.txt
+176	1976	7.838057	git_labs/2004-Knauer-original.txt
+177	1648	9.505158	git_labs/2016-labs-skew.txt
+178	1705	9.291496	arXiv:2206.12070 new column
+179	1761	9.097388	git_labs/2016-labs-skew.txt
+180	1894	8.553326	arXiv:2206.12070 new column
+181	1834	8.931570	git_labs/2016-labs-skew.txt
+182	1855	8.928302	arXiv:2206.12070 new column
+183	1859	9.007262	git_labs/2016-labs-skew.txt
+184	1960	8.636735	arXiv:2206.12070 new column
+185	1932	8.857402	arXiv:2210.15962 Table 1
+186	2005	8.627431	arXiv:2206.12070 new column
+187	1973	8.861885	git_labs/2016-labs-skew.txt
+189	1966	9.084690	git_labs/2016-labs-skew.txt
+190	1963	9.195110	arXiv:2206.12070 new column
+191	1903	9.585129	git_labs/2018-labs-skew.txt
+192	2064	8.930233	arXiv:2206.12070 new column
+193	2016	9.238343	arXiv:2206.12070 new column
+194	2177	8.644006	arXiv:2206.12070 new column
+195	2105	9.032067	git_labs/2018-labs-skew.txt
+196	2254	8.521739	arXiv:2206.12070 new column
+197	2162	8.975254	arXiv:2210.15962 Table 1
+198	2231	8.786195	arXiv:2206.12070 new column
+199	2187	9.053727	arXiv:2210.15962 Table 1
+200	2284	8.756567	arXiv:2206.12070 new column
+201	2220	9.099324	arXiv:2011.00068 Table 2
+202	2381	8.568669	arXiv:2206.12070 new column
+203	2317	8.892749	arXiv:2011.00068 Table 2
+204	2514	8.276850	arXiv:2206.12070 new column
+205	2390	8.791841	arXiv:2011.00068 Table 2
+206	2515	8.436581	arXiv:2206.12070 new column
+207	2351	9.112931	arXiv:2011.00068 Table 2
+208	2412	8.968491	arXiv:2206.12070 new column
+209	2360	9.254449	arXiv:2011.00068 Table 2
+210	2409	9.153176	arXiv:2206.12070 new column
+211	2457	9.060033	arXiv:2011.00068 Table 2
+212	2426	9.262984	arXiv:2206.12070 new column
+213	2378	9.539319	arXiv:2011.00068 Table 2
+214	2495	9.177555	arXiv:2206.12070 new column
+215	2595	8.906551	arXiv:2011.00068 Table 2
+216	2716	8.589102	arXiv:2206.12070 new column
+217	2636	8.931904	arXiv:2011.00068 Table 2
+218	2853	8.328777	arXiv:2206.12070 new column
+219	2605	9.205566	arXiv:2210.15962 Table 1
+220	2854	8.479327	arXiv:2206.12070 new column
+221	2726	8.958364	arXiv:2011.00068 Table 2
+222	2827	8.716661	arXiv:2206.12070 new column
+223	2727	9.117895	arXiv:2210.15962 Table 1
+224	2944	8.521739	arXiv:2206.12070 new column
+225	2768	9.144689	arXiv:2210.15962 Table 1
+226	3009	8.487205	arXiv:2206.12070 new column
+227	2897	8.893511	arXiv:2011.00068 Table 2
+228	3174	8.189036	arXiv:2206.12070 new column
+229	2810	9.331139	arXiv:2210.15962 Table 1
+230	3239	8.166101	arXiv:2206.12070 new column
+231	2963	9.004556	arXiv:2210.15962 Table 1
+232	3340	8.057485	arXiv:2206.12070 new column
+233	3036	8.940876	arXiv:2011.00068 Table 2
+234	3309	8.273799	arXiv:2206.12070 new column
+235	2965	9.312816	arXiv:2210.15962 Table 1
+236	3326	8.372820	arXiv:2206.12070 new column
+237	3118	9.007216	arXiv:2210.15962 Table 1
+238	3395	8.342268	arXiv:2206.12070 new column
+239	3055	9.348773	arXiv:2210.15962 Table 1
+240	3492	8.247423	arXiv:2206.12070 new column
+241	3216	9.030006	arXiv:2210.15962 Table 1
+242	3593	8.149736	arXiv:2206.12070 new column
+243	3233	9.132230	arXiv:2210.15962 Table 1
+244	3494	8.519748	arXiv:2206.12070 new column
+245	3226	9.303317	arXiv:2210.15962 Table 1
+246	3631	8.333242	arXiv:2206.12070 new column
+247	3259	9.360080	arXiv:2210.15962 Table 1
+248	3836	8.016684	arXiv:2206.12070 new column
+249	3500	8.857286	arXiv:2011.00068 Table 2
+250	3813	8.195646	arXiv:2206.12070 new column
+251	3581	8.796565	arXiv:2011.00068 Table 2
+252	3738	8.494382	arXiv:2206.12070 new column
+253	3574	8.954813	arXiv:2206.12070 new column
+254	3787	8.518088	arXiv:2206.12070 new column
+255	3599	9.033759	arXiv:2011.00068 Table 2
+256	4032	8.126984	arXiv:2206.12070 new column
+257	3672	8.993600	arXiv:2011.00068 Table 2
+258	4033	8.252418	arXiv:2206.12070 new column
+259	3809	8.805592	arXiv:2011.00068 Table 2
+260	4090	8.264059	arXiv:2206.12070 new column
+261	3882	8.773957	arXiv:2011.00068 Table 2
+262	4247	8.081469	arXiv:2206.12070 new column
+263	4027	8.588155	arXiv:2011.00068 Table 2
+264	4264	8.172608	arXiv:2206.12070 new column
+265	4028	8.717105	arXiv:2206.12070 new column
+266	4365	8.104926	arXiv:2206.12070 new column
+267	4141	8.607703	arXiv:2011.00068 Table 2
+268	4478	8.019652	arXiv:2206.12070 new column
+269	4230	8.553310	arXiv:2011.00068 Table 2
+270	5011	7.273997	arXiv:2206.12070 new column
+271	4295	8.549593	arXiv:2011.00068 Table 2
+272	5028	7.357200	arXiv:2206.12070 new column
+273	4224	8.822088	arXiv:2011.00068 Table 2
+274	5225	7.184306	arXiv:2206.12070 new column
+275	4417	8.560675	arXiv:2011.00068 Table 2
+276	5094	7.477032	arXiv:2206.12070 new column
+277	4458	8.605765	arXiv:2011.00068 Table 2
+278	5423	7.125576	arXiv:2206.12070 new column
+279	4531	8.589826	arXiv:2011.00068 Table 2
+280	5392	7.270030	arXiv:2206.12070 new column
+281	4604	8.575261	arXiv:2011.00068 Table 2
+282	5381	7.389333	arXiv:2206.12070 new column
+283	4829	8.292504	arXiv:2011.00068 Table 2 printed merit factor
+284	5106	7.898159	arXiv:2206.12070 new column
+285	4734	8.578897	arXiv:2011.00068 Table 2
+286	5659	7.227072	arXiv:2206.12070 new column
+287	4951	8.318421	arXiv:2011.00068 Table 2
+288	5748	7.215031	arXiv:2206.12070 new column
+289	5128	8.143623	arXiv:2011.00068 Table 2
+290	5713	7.360406	arXiv:2206.12070 new column
+291	5169	8.191236	arXiv:2011.00068 Table 2
+292	5618	7.588466	arXiv:2206.12070 new column
+293	5306	8.089804	arXiv:2011.00068 Table 2
+294	5895	7.331298	arXiv:2206.12070 new column
+295	5403	8.053396	arXiv:2011.00068 Table 2
+296	6136	7.139505	arXiv:2206.12070 new column
+297	5500	8.019000	arXiv:2011.00068 Table 2
+298	6109	7.268293	arXiv:2206.12070 new column
+299	5485	8.149590	arXiv:2011.00068 Table 2
+300	5866	7.671326	arXiv:2206.12070 new column
+301	5438	8.330360	arXiv:2011.00068 Table 2
+302	5635	8.092635	arXiv:2206.12070 new column
+303	5623	8.163703	arXiv:2206.12070 new column
+304	5604	8.245539	arXiv:2206.12070 new column
+305	5724	8.125874	arXiv:2206.12070 new column
+306	5721	8.183534	arXiv:2206.12070 new column
+307	5697	8.271810	arXiv:2206.12070 new column
+308	5814	8.158239	arXiv:2206.12070 new column
+309	5906	8.083390	arXiv:2206.12070 new column
+310	6031	7.967170	arXiv:2206.12070 new column
+311	6131	7.887865	arXiv:2206.12070 new column
+312	6328	7.691530	arXiv:2206.12070 new column
+313	6428	7.620488	arXiv:2206.12070 new column
+314	6741	7.313158	arXiv:2206.12070 new column
+315	6597	7.520464	arXiv:2206.12070 new column
+316	6878	7.259087	arXiv:2206.12070 new column
+317	6734	7.461316	arXiv:2206.12070 new column
+318	6987	7.236582	arXiv:2206.12070 new column
+319	6823	7.457204	arXiv:2206.12070 new column
+320	6836	7.489760	arXiv:2206.12070 new column
+321	6664	7.731167	arXiv:2206.12070 new column
+322	6673	7.768920	arXiv:2206.12070 new column
+323	6681	7.807888	arXiv:2206.12070 new column
+324	6830	7.684919	arXiv:2206.12070 new column
+325	6938	7.612064	arXiv:2206.12070 new column
+326	7079	7.506427	arXiv:2206.12070 new column
+327	6883	7.767616	arXiv:2206.12070 new column
+328	7444	7.226222	arXiv:2206.12070 new column
+329	7380	7.333401	arXiv:2206.12070 new column
+330	7533	7.228196	arXiv:2206.12070 new column
+331	7357	7.446038	arXiv:2206.12070 new column
+332	7642	7.211725	arXiv:2206.12070 new column
+333	7598	7.297249	arXiv:2206.12070 new column
+334	7891	7.068559	arXiv:2206.12070 new column
+335	7519	7.462761	arXiv:2206.12070 new column
+336	7760	7.274227	arXiv:2206.12070 new column
+337	7720	7.355505	arXiv:2206.12070 new column
+338	7865	7.262810	arXiv:2206.12070 new column
+339	7393	7.772285	arXiv:2206.12070 new column
+340	7458	7.750067	arXiv:2206.12070 new column
+341	7522	7.729394	arXiv:2206.12070 new column
+342	7615	7.679842	arXiv:2206.12070 new column
+343	7707	7.632607	arXiv:2206.12070 new column
+344	8036	7.362867	arXiv:2206.12070 new column
+345	7948	7.487733	arXiv:2206.12070 new column
+346	8421	7.108182	arXiv:2206.12070 new column
+347	8325	7.231772	arXiv:2206.12070 new column
+348	8482	7.138882	arXiv:2206.12070 new column
+349	8406	7.244885	arXiv:2206.12070 new column
+350	8571	7.146191	arXiv:2206.12070 new column
+351	8627	7.140431	arXiv:2206.12070 new column
+352	8780	7.056036	arXiv:2206.12070 new column
+353	8576	7.264984	arXiv:2206.12070 new column
+354	8721	7.184727	arXiv:2206.12070 new column
+355	8521	7.394965	arXiv:2206.12070 new column
+356	8794	7.205822	arXiv:2206.12070 new column
+357	8514	7.484672	arXiv:2206.12070 new column
+358	8807	7.276258	arXiv:2206.12070 new column
+359	8787	7.333618	arXiv:2206.12070 new column
+360	9092	7.127145	arXiv:2206.12070 new column
+361	9084	7.173107	arXiv:2206.12070 new column
+362	8333	7.862955	arXiv:2206.12070 new column
+363	8309	7.929294	arXiv:2206.12070 new column
+364	8626	7.680037	arXiv:2206.12070 new column
+365	8926	7.462749	arXiv:2206.12070 new column
+366	9011	7.432915	arXiv:2206.12070 new column
+367	9243	7.286000	arXiv:2206.12070 new column
+368	9568	7.076923	arXiv:2206.12070 new column
+369	9460	7.196670	arXiv:2206.12070 new column
+370	9737	7.029886	arXiv:2206.12070 new column
+371	9241	7.447300	arXiv:2206.12070 new column
+372	9182	7.535613	arXiv:2206.12070 new column
+373	9122	7.626014	arXiv:2206.12070 new column
+374	9311	7.511331	arXiv:2206.12070 new column
+375	9499	7.402095	arXiv:2206.12070 new column
+376	9708	7.281417	arXiv:2206.12070 new column
+377	9668	7.350486	arXiv:2206.12070 new column
+378	10037	7.117864	arXiv:2206.12070 new column
+379	9789	7.336858	arXiv:2206.12070 new column
+380	10286	7.019249	arXiv:2206.12070 new column
+381	10078	7.201875	arXiv:2206.12070 new column
+382	10299	7.084377	arXiv:2206.12070 new column
+383	10367	7.074805	arXiv:2206.12070 new column
+384	10400	7.089231	arXiv:2206.12070 new column
+385	10224	7.248875	arXiv:2206.12070 new column
+386	10449	7.129677	arXiv:2206.12070 new column
+387	10401	7.199740	arXiv:2206.12070 new column
+388	10658	7.062488	arXiv:2206.12070 new column
+389	10234	7.393053	arXiv:2206.12070 new column
+390	10455	7.274032	arXiv:2206.12070 new column
+391	10675	7.160703	arXiv:2206.12070 new column
+392	10696	7.183246	arXiv:2206.12070 new column
+393	10736	7.193042	arXiv:2206.12070 new column
+394	10749	7.220951	arXiv:2206.12070 new column
+395	10781	7.236110	arXiv:2206.12070 new column
+396	10962	7.152709	arXiv:2206.12070 new column
+397	10950	7.196758	arXiv:2206.12070 new column
+398	11123	7.120561	arXiv:2206.12070 new column
+399	11007	7.231807	arXiv:2206.12070 new column
+400	10844	7.377352	ERK 2025 Figure 2
+401	11000	7.309136	ERK 2025 Figure 2
+402	11113	7.270944	ERK 2025 Figure 2
+403	11025	7.365488	ERK 2025 Figure 2
+404	10966	7.441911	ERK 2025 Figure 2
+405	10906	7.519943	ERK 2025 Figure 2
+406	11263	7.317589	ERK 2025 Figure 2
+407	11211	7.387789	ERK 2025 Figure 2
+408	11364	7.324182	ERK 2025 Figure 2
+409	11516	7.262982	ERK 2025 Figure 2
+410	11605	7.242568	ERK 2025 Figure 2
+411	11333	7.452616	ERK 2025 Figure 2
+412	11586	7.325393	ERK 2025 Figure 2
+413	11758	7.253317	ERK 2025 Figure 2
+414	11931	7.182801	ERK 2025 Figure 2
+415	11711	7.353130	ERK 2025 Figure 2
+416	11740	7.370358	ERK 2025 Figure 2
+417	11768	7.388214	ERK 2025 Figure 2
+418	11905	7.338261	ERK 2025 Figure 2
+419	12041	7.290134	ERK 2025 Figure 2
+420	12026	7.334109	ERK 2025 Figure 2
+421	11594	7.643652	ERK 2025 Figure 2
+422	11719	7.598089	ERK 2025 Figure 2
+423	11843	7.554209	ERK 2025 Figure 2
+424	12108	7.423852	ERK 2025 Figure 2
+425	12308	7.337707	ERK 2025 Figure 2
+426	12317	7.366891	ERK 2025 Figure 2
+427	12149	7.503869	ERK 2025 Figure 2
+428	12450	7.356787	ERK 2025 Figure 2
+429	12750	7.217294	ERK 2025 Figure 2
+430	12707	7.275517	ERK 2025 Figure 2
+431	12423	7.476495	ERK 2025 Figure 2
+432	12308	7.581410	ERK 2025 Figure 2
+433	12016	7.801639	ERK 2025 Figure 2
+434	12201	7.718876	ERK 2025 Figure 2
+435	12385	7.639281	ERK 2025 Figure 2
+436	12434	7.644201	ERK 2025 Figure 2
+437	12642	7.552958	ERK 2025 Figure 2
+438	12879	7.447939	ERK 2025 Figure 2
+439	12851	7.498288	ERK 2025 Figure 2
+440	13228	7.317811	ERK 2025 Figure 2
+441	12996	7.482341	ERK 2025 Figure 2
+442	13253	7.370558	ERK 2025 Figure 2
+443	13185	7.442131	ERK 2025 Figure 2
+444	13354	7.381159	ERK 2025 Figure 2
+445	13190	7.506634	ERK 2025 Figure 2
+446	13243	7.510232	ERK 2025 Figure 2
+447	13295	7.514442	ERK 2025 Figure 2
+448	13404	7.486720	ERK 2025 Figure 2
+449	13512	7.460073	ERK 2025 Figure 2
+450	13009	7.783073	arXiv:2607.09688
+451	12625	8.055485	arXiv:2607.09688
+452	13074	7.813370	arXiv:2607.09688
+453	13338	7.692645	arXiv:2409.07222
+454	13319	7.737668	arXiv:2409.07222
+455	13043	7.936249	arXiv:2607.09688
+456	13288	7.824202	arXiv:2607.09688
+457	13532	7.716856	arXiv:2607.09688
+458	13837	7.579822	arXiv:2607.09688
+459	14101	7.470428	arXiv:2607.09688
+460	13870	7.627974	arXiv:2607.09688
+461	13574	7.828238	arXiv:2607.09688
+462	13811	7.727319	arXiv:2607.09688
+463	14047	7.630419	mdayan8/labs-continuation (Oct 2026)
+464	14396	7.477633	mdayan8/labs-continuation (Oct 2026)
+465	14336	7.541330	arXiv:2607.09688
+466	14649	7.411974	arXiv:2409.07222
+467	14713	7.411439	arXiv:2409.07222
+468	14586	7.508021	arXiv:2409.07222
+469	14626	7.519520	arXiv:2409.07222
+470	14759	7.483569	arXiv:2409.07222
+471	14683	7.554349	arXiv:2409.07222
+472	15088	7.382821	arXiv:2409.07222
+473	14932	7.491595	arXiv:2409.07222
+474	15125	7.427306	arXiv:2409.07222
+475	15197	7.423340	arXiv:2607.09688
+476	15110	7.497551	arXiv:2607.09688
+477	15022	7.573193	arXiv:2607.09688
+478	15115	7.558187	arXiv:2607.09688
+479	15007	7.644466	arXiv:2607.09688
+480	15160	7.598945	arXiv:2607.09688
+481	15016	7.703816	arXiv:2607.09688
+482	15169	7.657855	arXiv:2607.09688
+483	15321	7.613374	arXiv:2607.09688
+484	15646	7.486131	arXiv:2607.09688
+485	15970	7.364590	mdayan8/labs-continuation (Oct 2026)
+486	16119	7.326633	arXiv:2409.07222
+487	15927	7.445501	arXiv:2409.07222
+488	16032	7.427146	arXiv:2409.07222
+489	15796	7.569036	arXiv:2409.07222
+490	16005	7.500781	arXiv:2607.09688
+491	15957	7.554083	arXiv:2607.09688
+492	15822	7.649602	arXiv:2409.07222
+493	15622	7.779062	arXiv:2409.07222
+494	15955	7.647634	arXiv:2607.09688
+495	16155	7.583565	arXiv:2607.09688
+496	16308	7.542801	arXiv:2607.09688
+497	16568	7.454400	arXiv:2607.09688
+498	16825	7.370104	arXiv:2607.09688
+499	16925	7.356012	arXiv:2409.07222
+500	17026	7.341713	arXiv:2409.07222
+501	16946	7.405907	arXiv:2409.07222
+502	17039	7.394918	arXiv:2409.07222
+503	16987	7.447136	arXiv:2409.07222
+504	17236	7.368763	arXiv:2409.07222
+505	16996	7.502501	arXiv:2409.07222
+506	17301	7.399457	arXiv:2409.07222
+507	17517	7.337130	arXiv:2409.07222
+508	17698	7.290767	arXiv:2409.07222
+509	17358	7.462870	arXiv:2409.07222
+510	17787	7.311520	arXiv:2409.07222
+511	17887	7.299184	arXiv:2409.07222
+512	17996	7.283396	arXiv:2409.07222
+513	18264	7.204583	arXiv:2409.07222
+514	18249	7.238643	arXiv:2409.07222
+515	18265	7.260471	arXiv:2409.07222
+516	18278	7.283510	arXiv:2607.09688
+517	18150	7.363333	arXiv:2607.09688
+518	18463	7.266533	arXiv:2607.09688
+519	18483	7.286723	arXiv:2409.07222
+520	18680	7.237687	arXiv:2409.07222
+521	18876	7.190109	arXiv:2409.07222
+522	18829	7.235753	arXiv:2409.07222
+523	18917	7.229714	arXiv:2409.07222
+524	19230	7.139262	arXiv:2409.07222
+525	18934	7.278573	arXiv:2409.07222
+526	19123	7.234116	arXiv:2409.07222
+527	19343	7.179057	arXiv:2409.07222
+528	19840	7.025806	mdayan8/labs-continuation (Oct 2026)
+529	20280	6.899433	mdayan8/labs-continuation (Oct 2026)
+530	20601	6.817630	mdayan8/labs-continuation (Oct 2026)
+531	20933	6.734845	mdayan8/labs-continuation (Oct 2026)
+532	21278	6.650625	mdayan8/labs-continuation (Oct 2026)
+533	21446	6.623356	mdayan8/labs-continuation (Oct 2026)
+534	21647	6.586502	mdayan8/labs-continuation (Oct 2026)
+535	22139	6.464271	mdayan8/labs-continuation (Oct 2026)
+536	22548	6.370765	mdayan8/labs-continuation (Oct 2026)
+537	22716	6.347266	Legendre construction (rotated, periodically extended; computed here)
+538	22853	6.332735	Legendre(p=503,r=112)
+539	22941	6.331917	Legendre(p=503,r=111)
+540	23066	6.320992	Legendre construction (rotated, periodically extended; computed here)
+541	23110	6.332345	Legendre(p=503,r=109)
+542	23259	6.315061	Legendre construction (rotated, periodically extended; computed here)
+543	23315	6.323161	Algebraic(263)
+544	23452	6.309398	Algebraic(263)
+545	23544	6.307870	Legendre construction (rotated, periodically extended; computed here)
+546	23665	6.298669	Algebraic(263)
+547	23729	6.304712	Algebraic(263)
+548	23814	6.305199	Algebraic(263)
+549	23874	6.312327	Algebraic(263)
+550	24007	6.300246	Algebraic(263)
+551	24023	6.318965	Algebraic(263)
+552	24116	6.317466	Algebraic(263)
+553	24248	6.305860	Algebraic(263)
+554	24325	6.308654	Algebraic(263)
+555	24373	6.318980	Algebraic(263)
+556	24478	6.314568	Algebraic(263)
+557	24598	6.306387	Legendre construction (rotated, periodically extended; computed here)
+558	24667	6.311347	Algebraic(263)
+559	24767	6.308414	Algebraic(263)
+560	24816	6.318504	Algebraic(263)
+561	24844	6.333944	Algebraic(263)
+562	24921	6.336905	Algebraic(263)
+563	25009	6.337099	Algebraic(263)
+564	25130	6.329009	Legendre(p=523,r=109)
+565	25274	6.315284	Legendre construction (rotated, periodically extended; computed here)
+566	25327	6.324397	Legendre construction (rotated, periodically extended; computed here)
+567	24827	6.474584	mdayan8/labs-continuation (Oct 2026)
+568	24564	6.567009	mdayan8/labs-continuation (Oct 2026)
+569	24224	6.682649	mdayan8/labs-continuation (Oct 2026)
+570	23677	6.861089	mdayan8/labs-continuation (Oct 2026)
+571	23453	6.950944	mdayan8/labs-continuation (Oct 2026)
+572	23058	7.094804	mdayan8/labs-continuation (Oct 2026)
+573	22558	7.277440	arXiv:2607.09688
+574	22779	7.232012	mdayan8/labs-continuation (Oct 2026)
+575	22999	7.187813	mdayan8/labs-continuation (Oct 2026)
+576	23444	7.075926	mdayan8/labs-continuation (Oct 2026)
+577	23740	7.011984	mdayan8/labs-continuation (Oct 2026)
+578	24225	6.895439	mdayan8/labs-continuation (Oct 2026)
+579	24481	6.846963	mdayan8/labs-continuation (Oct 2026)
+580	24710	6.806961	mdayan8/labs-continuation (Oct 2026)
+581	25122	6.718434	mdayan8/labs-continuation (Oct 2026)
+582	25575	6.622170	mdayan8/labs-continuation (Oct 2026)
+583	26023	6.530550	mdayan8/labs-continuation (Oct 2026)
+584	26484	6.438907	mdayan8/labs-continuation (Oct 2026)
+585	26700	6.408708	mdayan8/labs-continuation (Oct 2026)
+586	27197	6.313123	mdayan8/labs-continuation (Oct 2026)
+587	27477	6.270135	Legendre(p=563,r=413)
+588	27518	6.282143	Legendre(p=563,r=412)
+589	27562	6.293466	Legendre construction (rotated, periodically extended; computed here)
+590	27595	6.307302	Legendre(p=563,r=410)
+591	27707	6.303118	Legendre(p=563,r=409)
+592	27780	6.307847	Legendre(p=563,r=406)
+593	27876	6.307379	Legendre construction (rotated, periodically extended; computed here)
+594	27897	6.323906	Legendre(p=563,r=406)
+595	28041	6.312632	Legendre(p=563,r=405)
+596	28114	6.317422	Legendre(p=563,r=404)
+597	28254	6.307231	Legendre(p=563,r=403)
+598	28407	6.294294	Legendre construction (rotated, periodically extended; computed here)
+599	28479	6.299396	Legendre construction (rotated, periodically extended; computed here)
+600	28500	6.315789	Legendre construction (rotated, periodically extended; computed here)
+601	28556	6.324433	Legendre(p=571,r=418)
+602	28613	6.332856	Legendre construction (rotated, periodically extended; computed here)
+603	28717	6.330902	Legendre(p=571,r=415)
+604	28766	6.341097	Legendre construction (rotated, periodically extended; computed here)
+605	28850	6.343588	Legendre construction (rotated, periodically extended; computed here)
+606	28971	6.337993	Legendre construction (rotated, periodically extended; computed here)
+607	29075	6.336182	Legendre construction (rotated, periodically extended; computed here)
+608	29216	6.326396	Legendre construction (rotated, periodically extended; computed here)
+609	29220	6.346355	Legendre construction (rotated, periodically extended; computed here)
+610	29345	6.340092	Legendre construction (rotated, periodically extended; computed here)
+611	29408	6.347269	Legendre construction (rotated, periodically extended; computed here)
+612	29433	6.362654	Legendre construction (rotated, periodically extended; computed here)
+613	29469	6.375666	Legendre construction (rotated, periodically extended; computed here)
+614	29470	6.396267	Legendre construction (rotated, periodically extended; computed here)
+615	29566	6.396283	Legendre construction (rotated, periodically extended; computed here)
+616	29731	6.381487	Legendre construction (rotated, periodically extended; computed here)
+617	29823	6.382473	Legendre construction (rotated, periodically extended; computed here)
+618	29908	6.384981	Legendre construction (rotated, periodically extended; computed here)
+619	29980	6.390277	Legendre construction (rotated, periodically extended; computed here)
+620	30125	6.380083	Legendre construction (rotated, periodically extended; computed here)
+621	30158	6.393677	Algebraic(311)
+622	30131	6.420033	Algebraic(311)
+623	30167	6.433006	Algebraic(311)
+624	30324	6.420261	Algebraic(311)
+625	30452	6.413782	Algebraic(311)
+626	30569	6.409696	Algebraic(311)
+627	30601	6.423467	Algebraic(311)
+628	30746	6.413582	Algebraic(311)
+629	30766	6.429841	Algebraic(311)
+630	30903	6.421707	Algebraic(311)
+631	31019	6.418018	Algebraic(311)
+632	31132	6.415007	Algebraic(311)
+633	31292	6.402419	Algebraic(311)
+634	31437	6.393040	Algebraic(311)
+635	31457	6.409146	Algebraic(311)
+636	32109	6.298795	Legendre construction (rotated, periodically extended; computed here)
+637	32193	6.302131	Legendre construction (rotated, periodically extended; computed here)
+638	32330	6.295144	Legendre construction (rotated, periodically extended; computed here)
+639	32402	6.300861	Legendre construction (rotated, periodically extended; computed here)
+640	32455	6.310276	Legendre construction (rotated, periodically extended; computed here)
+641	32523	6.316776	Legendre construction (rotated, periodically extended; computed here)
+642	32592	6.323085	Legendre construction (rotated, periodically extended; computed here)
+643	32652	6.331144	Legendre construction (rotated, periodically extended; computed here)
+644	32737	6.334362	Legendre construction (rotated, periodically extended; computed here)
+645	32849	6.332385	Legendre construction (rotated, periodically extended; computed here)
+646	32894	6.343345	Legendre construction (rotated, periodically extended; computed here)
+647	33042	6.334499	Legendre construction (rotated, periodically extended; computed here)
+648	33195	6.324808	Legendre construction (rotated, periodically extended; computed here)
+649	33307	6.323010	Legendre construction (rotated, periodically extended; computed here)
+650	33396	6.325608	Legendre construction (rotated, periodically extended; computed here)
+651	33432	6.338254	Legendre construction (rotated, periodically extended; computed here)
+652	33593	6.327271	Legendre construction (rotated, periodically extended; computed here)
+653	33721	6.322603	Legendre construction (rotated, periodically extended; computed here)
+654	33810	6.325288	Legendre construction (rotated, periodically extended; computed here)
+655	33874	6.332659	Legendre construction (rotated, periodically extended; computed here)
+656	34047	6.319734	Legendre construction (rotated, periodically extended; computed here)
+657	34115	6.326381	Legendre construction (rotated, periodically extended; computed here)
+658	34280	6.315111	Legendre construction (rotated, periodically extended; computed here)
+659	34392	6.313692	Legendre construction (rotated, periodically extended; computed here)
+660	34517	6.309934	Legendre construction (rotated, periodically extended; computed here)
+661	34721	6.291884	Legendre construction (rotated, periodically extended; computed here)
+662	34838	6.289741	Legendre construction (rotated, periodically extended; computed here)
+663	35002	6.279198	Legendre construction (rotated, periodically extended; computed here)
+664	35139	6.273599	Legendre construction (rotated, periodically extended; computed here)
+665	35199	6.281784	Legendre construction (rotated, periodically extended; computed here)
+666	35308	6.281239	Legendre construction (rotated, periodically extended; computed here)
+667	35400	6.283743	Legendre construction (rotated, periodically extended; computed here)
+668	35525	6.280422	Legendre construction (rotated, periodically extended; computed here)
+669	35621	6.282263	Legendre construction (rotated, periodically extended; computed here)
+670	35722	6.283243	Legendre construction (rotated, periodically extended; computed here)
+671	35798	6.288633	Legendre construction (rotated, periodically extended; computed here)
+672	35939	6.282646	Legendre construction (rotated, periodically extended; computed here)
+673	36023	6.286664	Legendre construction (rotated, periodically extended; computed here)
+674	36080	6.295399	Legendre construction (rotated, periodically extended; computed here)

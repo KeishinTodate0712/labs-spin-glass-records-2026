@@ -1,0 +1,37 @@
+# Build artifacts and compiled binaries
+*.exe
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.log
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Third-party cached papers/archives
+*.tar
+*.tar.gz
+*.pdf
+*.tex
+solvers/midlength/git_labs/
+solvers/relaxed_cont/record-energy-gains.html
+
+# Reconnaissance & temporary scratch files
+scout/
+data/_dl_*
+data/seeds_2026.tsv
+data/sota_baseline_2026.tsv
+results/_tmp_*
+results/*_records.tsv
+solvers/*/*.tsv
+solvers/*/*.txt
+solvers/*/*.log
+solvers/*/*.json
+solvers/*/_build_*.bat
+solvers/*/build*.cmd
+!solvers/saw_thompson/chirp_prefixes.json
