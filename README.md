@@ -4,7 +4,7 @@
 
 ![Merit Factor Frontier](assets/labs_merit_factor_frontier.png)
 
-> **日本語サマリー**: 統計物理学（Bernasconi イジング・スピングラス模型）・量子計算ベンチマーク（QAOA）・レーダー/通信工学の有名難問 **LABS（低自己相関二値列）** において、公開論文（Dimitrov 2022, ERK 2025, Vega A100 2026 `arXiv:2607.09688`, `mdayan8` 2026年10月）および **1長さあたり458万通りの Legendre / Jacobi / JKS `++--` 代数構成すべてを厳密に上回る68本の新記録配列** を発見・純粋整数検証しました。依存ゼロの検証スクリプト `python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audited_baseline_2026.tsv` で数秒以内に全68本（誤差0件）を再現検証できます。
+> **日本語サマリー**: 統計物理学（Bernasconi イジング・スピングラス模型）・量子計算ベンチマーク（QAOA）・レーダー/通信工学の有名難問 **LABS（低自己相関二値列）** において、2026年12月5日時点で調査・確認した主要公開論文（Dimitrov 2022, ERK 2025, Vega A100 2026 `arXiv:2607.09688`, `mdayan8` 2026年10月 等）および **1長さあたり458万通りの Legendre / Jacobi / JKS `++--` 代数構成すべてを厳密に上回る、調査範囲での最良配列68本** を発見・純粋整数検証しました。依存ゼロの検証スクリプト `python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audited_baseline_2026.tsv` で数秒以内に全68本（誤差0件）を再現検証できます。
 
 ---
 
@@ -29,8 +29,8 @@ Every sequence in [`data/new_records_verified.tsv`](data/new_records_verified.ts
    - Odd lengths **$L = 361$** ($F = 7.1731 \to \mathbf{7.7980}$, $-728$ energy) and **$L = 449$** ($E = 13{,}512 \to \mathbf{13{,}392}$, strictly improving on ERK 2025 Figure 2).
 
 2. **Direct Resolution of Open Problem #1 from `mdayan8` (Oct 2026) — Breaking Into Both Untouched Gaps ($L = 537\text{--}566$ and $L \ge 587$)**:
-   - **22 strict new records in $L = 537\text{--}566$**, reaching **$F = 6.4549$ at $L = 566$**, **$F = 6.4502$ at $L = 564$**, **$F = 6.4483$ at $L = 537$**, and **$F = 6.4479$ at $L = 565$** ($-520$ energy below standard Legendre).
-   - **17 strict new records in $L = 587\text{--}607$**, reaching **$F = 6.3748$ at $L = 588$**, **$F = 6.3741$ at $L = 587$**, and **$F = 6.3559$ at $L = 605$**.
+   - **22 verified improvements in $L = 537\text{--}566$**, reaching **$F = 6.4549$ at $L = 566$**, **$F = 6.4502$ at $L = 564$**, **$F = 6.4483$ at $L = 537$**, and **$F = 6.4479$ at $L = 565$** ($-520$ energy below standard Legendre).
+   - **17 verified improvements in $L = 587\text{--}607$**, reaching **$F = 6.3748$ at $L = 588$**, **$F = 6.3741$ at $L = 587$**, and **$F = 6.3559$ at $L = 605$**.
 
 3. **Direct Resolution of Open Problem #2 from `mdayan8` (Oct 2026) — Escaping Continued-Record Basins**:
    - Prior short 1-flip GPU tabu runs could not escape continued-record basins. We demonstrate that **simultaneous 2-bit flips**, **domain-wall slides**, **elastic delete-$i$/insert-$j$ shifts**, **randomized-tenure tabu ($[L/12, L/5]$)**, and **unrestricted (non-skew) Parallel Tempering** escape strict 1-flip local minima directly:
@@ -56,12 +56,14 @@ python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audi
 
 Expected output:
 ```text
-SUMMARY data/new_records_verified.tsv: rows=68, unique_L=68, errors=0, STRICT_WORLD_RECORDS=68
+SUMMARY data/new_records_verified.tsv: rows=68, unique_L=68, errors=0, VERIFIED_IMPROVEMENTS=68
 ```
+
+> **Scope note**: All claims in this repository are strictly scoped to the public literature, archives, and 4,586,096-window algebraic construction sweeps audited as of 2026-12-05 (see [`results/LITERATURE_AUDIT.md`](results/LITERATURE_AUDIT.md)).
 
 ---
 
-## Complete Table of 68 Strictly Audited New Records
+## Complete Table of 68 Verified Improvements Over Checked Baselines
 
 ### A. Mid-Length Breakthroughs ($L = 204\text{--}449$, 16 lengths)
 

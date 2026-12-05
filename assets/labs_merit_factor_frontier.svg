@@ -305,7 +305,7 @@ text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; }
 <text x="805.8" y="568.0" text-anchor="middle" style="font-size:10.5px;fill:#7dd3fc;">Open gap 537–566 (22 broken)</text>
 <text x="1076.7" y="568.0" text-anchor="middle" style="font-size:10.5px;fill:#c4b5fd;">Gap ≥587 (17 broken)</text>
 <circle cx="46" cy="652" r="4.5" fill="#38bdf8"/>
-<text x="58" y="656" class="legend">New Verified Record (this work, 68 lengths, 0 errors)</text>
+<text x="58" y="656" class="legend">Verified Improvement (this work, 68 lengths, 0 errors)</text>
 <circle cx="430" cy="652" r="3.8" fill="#94a3b8"/>
 <text x="442" y="656" class="legend">Strictest Prior Audited Baseline (published papers + 4.58M Legendre/Jacobi/JKS sweep)</text>
 <line x1="985" y1="652" x2="1010" y2="652" stroke="#22d3ee" stroke-width="2"/>

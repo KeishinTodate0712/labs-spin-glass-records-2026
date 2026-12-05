@@ -154,17 +154,17 @@ def check_file(tsv_path: str, baseline_path: str | None = None, verbose: bool = 
                 if verbose:
                     tag = "skew" if skew else "full"
                     print(
-                        f"NEW WORLD RECORD  L={L:4d}  E={E:6d} (prev E={bE})  "
+                        f"VERIFIED IMPROVEMENT  L={L:4d}  E={E:6d} (prev E={bE})  "
                         f"F={F:.6f} (prev {bF:.4f}, +{gain:.6f})  [{tag}]  vs {bsrc}"
                     )
             elif verbose and len(best_by_L) <= 50:
-                print(f"  verified        L={L:4d}  E={E:6d}  F={F:.6f}  (baseline {bF:.4f})")
+                print(f"  verified            L={L:4d}  E={E:6d}  F={F:.6f}  (baseline {bF:.4f})")
         elif verbose:
-            print(f"  verified        L={L:4d}  E={E:6d}  F={F:.6f}  (no baseline)")
+            print(f"  verified            L={L:4d}  E={E:6d}  F={F:.6f}  (no baseline)")
 
     print(
         f"SUMMARY {tsv_path}: rows={n_total}, unique_L={len(best_by_L)}, "
-        f"errors={n_err}, STRICT_WORLD_RECORDS={n_beats}"
+        f"errors={n_err}, VERIFIED_IMPROVEMENTS={n_beats}"
     )
     return 1 if n_err > 0 else 0
 

@@ -141,7 +141,7 @@ def build_svg(new_recs, base_map):
     # Legend bar at bottom
     ly = H - 24
     svg.append(f'<circle cx="46" cy="{ly - 4}" r="4.5" fill="#38bdf8"/>')
-    svg.append(f'<text x="58" y="{ly}" class="legend">New Verified Record (this work, 68 lengths, 0 errors)</text>')
+    svg.append(f'<text x="58" y="{ly}" class="legend">Verified Improvement (this work, 68 lengths, 0 errors)</text>')
     svg.append(f'<circle cx="430" cy="{ly - 4}" r="3.8" fill="#94a3b8"/>')
     svg.append(f'<text x="442" y="{ly}" class="legend">Strictest Prior Audited Baseline (published papers + 4.58M Legendre/Jacobi/JKS sweep)</text>')
     svg.append(f'<line x1="985" y1="{ly - 4}" x2="1010" y2="{ly - 4}" stroke="#22d3ee" stroke-width="2"/>')
