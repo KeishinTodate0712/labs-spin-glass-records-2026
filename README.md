@@ -1,5 +1,7 @@
 # 68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)
 
+**Discoverer / Author**: **Keishin Todate（戸舘 慧信）** · GitHub: [@KeishinTodate0712](https://github.com/KeishinTodate0712) · Date: 2026-12-05
+
 ![Merit Factor Frontier](assets/labs_merit_factor_frontier.png)
 
 > **日本語サマリー**: 統計物理学（Bernasconi イジング・スピングラス模型）・量子計算ベンチマーク（QAOA）・レーダー/通信工学の有名難問 **LABS（低自己相関二値列）** において、公開論文（Dimitrov 2022, ERK 2025, Vega A100 2026 `arXiv:2607.09688`, `mdayan8` 2026年10月）および **1長さあたり458万通りの Legendre / Jacobi / JKS `++--` 代数構成すべてを厳密に上回る68本の新記録配列** を発見・純粋整数検証しました。依存ゼロの検証スクリプト `python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audited_baseline_2026.tsv` で数秒以内に全68本（誤差0件）を再現検証できます。
@@ -202,6 +204,25 @@ All solvers were developed and executed on a single workstation (**AMD Ryzen 9 5
 - B. Bošković, F. Brglez, J. Brest, [`borkob/git_labs`](https://github.com/borkob/git_labs) archive.
 - J. Jedwab, D. J. Katz, K.-U. Schmidt, *Advances in the Merit Factor Problem for Binary Sequences*, [arXiv:1205.0626](https://arxiv.org/abs/1205.0626) (2013).
 - P. Borwein, K.-K. S. Choi, J. Jedwab, *Binary Sequences with Merit Factor Greater Than 6.34*, IEEE Trans. Inf. Theory (2004).
+
+---
+
+## Citation
+
+If you use these verified sequences, audited baselines, or solvers in research, please cite:
+
+```bibtex
+@misc{todate2026labs68,
+  author       = {Todate, Keishin},
+  title        = {68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/KeishinTodate0712/labs-spin-glass-records-2026}},
+  note         = {Pure-integer verified dataset, literature audit, and CUDA/C++ solvers}
+}
+```
+
+Metadata is also provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
 ---
 

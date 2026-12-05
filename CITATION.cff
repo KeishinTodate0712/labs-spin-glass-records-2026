@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these verified LABS sequences, baseline audits, or solvers, please cite this work as below."
+type: dataset
+title: "68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)"
+version: "1.0.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Todate"
+    given-names: "Keishin"
+    alias: "KeishinTodate0712"
+repository-code: "https://github.com/KeishinTodate0712/labs-spin-glass-records-2026"
+url: "https://github.com/KeishinTodate0712/labs-spin-glass-records-2026"
+license: "MIT"
+keywords:
+  - "LABS"
+  - "low autocorrelation binary sequences"
+  - "Bernasconi model"
+  - "spin glass"
+  - "merit factor"
+  - "combinatorial optimization"
+  - "CUDA"
+abstract: >-
+  68 pure-integer verified new best-known Low-Autocorrelation Binary Sequences
+  (Bernasconi Ising spin glass) spanning L=204-449 and L=528-607, strictly
+  improving on all checked 2026 public tables and an exhaustive 4,586,096-window
+  per-length Legendre/Jacobi/JKS algebraic construction audit, together with a
+  zero-dependency exact O(L^2) verifier and RTX 3080 CUDA / C++ OpenMP solvers.

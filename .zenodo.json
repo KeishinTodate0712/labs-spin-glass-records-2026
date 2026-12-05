@@ -1,0 +1,21 @@
+{
+  "title": "68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)",
+  "upload_type": "dataset",
+  "description": "68 pure-integer verified new best-known Low-Autocorrelation Binary Sequences (Bernasconi Ising spin glass model) across L = 204-449 (16 lengths, including L = 256 with F = 8.7242 and L = 274 with F = 8.6713) and L = 528-607 (52 lengths, including 39 strict breakthroughs into the previously open gaps L = 537-566 and L >= 587 and 13 improvements over continued-record basins). Every sequence is independently verified by exact O(L^2) pure-integer arithmetic against all checked 2026 published literature and an exhaustive per-length audit of 4,586,096 Legendre, Jacobi, and Jedwab-Katz-Schmidt character sequences. Includes zero-dependency verifier and reproducible C++/OpenMP and RTX 3080 CUDA solvers.",
+  "creators": [
+    {
+      "name": "Todate, Keishin"
+    }
+  ],
+  "keywords": [
+    "Low-Autocorrelation Binary Sequences",
+    "LABS",
+    "Bernasconi model",
+    "Ising spin glass",
+    "Merit factor",
+    "Combinatorial optimization",
+    "CUDA"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
