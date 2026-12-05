@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these verified LABS sequences, baseline audits, or solvers, please cite this work as below."
 type: dataset
-title: "68 Verified New Best-Known Low-Autocorrelation Binary Sequences (Bernasconi Spin Glass)"
-version: "1.0.0"
+title: "148 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines"
+version: "1.1.0"
 date-released: "2026-12-05"
 doi: "10.5281/zenodo.24863649"
 identifiers:
@@ -11,7 +11,7 @@ identifiers:
     description: "Zenodo concept DOI (all versions)"
   - type: doi
     value: "10.5281/zenodo.24863650"
-    description: "Zenodo version 1.0.0 archive"
+    description: "Zenodo version 1.0.0 archive (68 lengths)"
 authors:
   - family-names: "Todate"
     given-names: "Keishin"
@@ -28,8 +28,12 @@ keywords:
   - "combinatorial optimization"
   - "CUDA"
 abstract: >-
-  68 pure-integer verified new best-known Low-Autocorrelation Binary Sequences
-  (Bernasconi Ising spin glass) spanning L=204-449 and L=528-607, strictly
-  improving on all checked 2026 public tables and an exhaustive 4,586,096-window
-  per-length Legendre/Jacobi/JKS algebraic construction audit, together with a
-  zero-dependency exact O(L^2) verifier and RTX 3080 CUDA / C++ OpenMP solvers.
+  148 pure-integer verified improvements over checked 2026 public LABS
+  (Bernasconi Ising spin glass) baselines spanning L=200-449 (86 lengths,
+  including 7 sequences with F > 9.0) and L=528-670 (62 lengths, including
+  39 breakthroughs into the previously open gaps L=537-566 and L=587-607,
+  10 new lengths in L=639-670, and 13 improvements over continued-record
+  basins). Every sequence strictly beats all checked 2026 published tables
+  and an exhaustive 4,586,096-window per-length Legendre/Jacobi/JKS algebraic
+  construction audit, verified with zero dependencies by exact O(L^2) integer
+  arithmetic.

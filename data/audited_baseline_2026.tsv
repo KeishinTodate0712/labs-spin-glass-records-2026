@@ -513,24 +513,24 @@
 633	31292	6.402419	Algebraic(311)
 634	31437	6.393040	Algebraic(311)
 635	31457	6.409146	Algebraic(311)
-636	32109	6.298795	Legendre construction (rotated, periodically extended; computed here)
-637	32193	6.302131	Legendre construction (rotated, periodically extended; computed here)
-638	32330	6.295144	Legendre construction (rotated, periodically extended; computed here)
-639	32402	6.300861	Legendre construction (rotated, periodically extended; computed here)
-640	32455	6.310276	Legendre construction (rotated, periodically extended; computed here)
-641	32523	6.316776	Legendre construction (rotated, periodically extended; computed here)
-642	32592	6.323085	Legendre construction (rotated, periodically extended; computed here)
-643	32652	6.331144	Legendre construction (rotated, periodically extended; computed here)
-644	32737	6.334362	Legendre construction (rotated, periodically extended; computed here)
-645	32849	6.332385	Legendre construction (rotated, periodically extended; computed here)
+636	31566	6.407147	modified-Legendre 311 factor-mask=0 N 309
+637	31694	6.401354	modified-Legendre 311 factor-mask=0 N 308
+638	31859	6.388211	modified-Legendre 311 factor-mask=0 N 307
+639	32035	6.373045	modified-Legendre 311 factor-mask=0 N 306
+640	32200	6.360248	modified-Legendre 311 factor-mask=0 N 306
+641	32312	6.358025	modified-Legendre 311 factor-mask=0 N 308
+642	32457	6.349385	modified-Legendre 311 factor-mask=0 N 307
+643	32549	6.351178	modified-Legendre 311 factor-mask=0 N 308
+644	32702	6.341141	modified-Legendre 311 factor-mask=0 N 307
+645	32786	6.344553	modified-Legendre 311 factor-mask=0 N 308
 646	32894	6.343345	Legendre construction (rotated, periodically extended; computed here)
-647	33042	6.334499	Legendre construction (rotated, periodically extended; computed here)
-648	33195	6.324808	Legendre construction (rotated, periodically extended; computed here)
-649	33307	6.323010	Legendre construction (rotated, periodically extended; computed here)
-650	33396	6.325608	Legendre construction (rotated, periodically extended; computed here)
+647	33023	6.338143	modified-Legendre 311 factor-mask=0 N 309
+648	33056	6.351404	modified-Legendre 311 factor-mask=0 N 308
+649	33192	6.344917	modified-Legendre 311 factor-mask=0 N 308
+650	33309	6.342130	modified-Legendre 311 factor-mask=0 N 306
 651	33432	6.338254	Legendre construction (rotated, periodically extended; computed here)
-652	33593	6.327271	Legendre construction (rotated, periodically extended; computed here)
-653	33721	6.322603	Legendre construction (rotated, periodically extended; computed here)
+652	33590	6.327836	modified-Legendre 311 factor-mask=0 N 304
+653	33654	6.335190	modified-Legendre 311 factor-mask=0 N 306
 654	33810	6.325288	Legendre construction (rotated, periodically extended; computed here)
 655	33874	6.332659	Legendre construction (rotated, periodically extended; computed here)
 656	34047	6.319734	Legendre construction (rotated, periodically extended; computed here)
