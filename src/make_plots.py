@@ -37,7 +37,7 @@ def build_svg(new_recs, base_map):
         '</style>',
         '</defs>',
         f'<rect width="{W}" height="{H}" rx="12" fill="#0f172a"/>',
-        f'<text x="36" y="40" class="title">{len(new_recs)} Verified Improvements Over Checked 2026 LABS Baselines (v1.1.0)</text>',
+        f'<text x="36" y="40" class="title">{len(new_recs)} Verified Improvements Over Checked 2026 LABS Baselines (v2.0.0)</text>',
         '<text x="36" y="61" class="subtitle">Pure-integer O(L^2) verified merit factor F = L^2 / (2E) strictly beating audited public literature (Dimitrov 2022, ERK 2025, Vega A100 2026, mdayan8) &amp; 4.58M algebraic constructions/L</text>',
     ]
 
@@ -105,26 +105,26 @@ def build_svg(new_recs, base_map):
         pts_a, [], callouts_a,
     )
 
-    # Panel B: Long-length frontier L=525..674 (62 lengths!)
+    # Panel B: Long-length frontier L=525..725
     pts_b = [(r["L"], r["F"], r["prev_F"]) for r in new_recs if r["L"] >= 525]
-    base_b = [(L, base_map[L]) for L in range(526, 671) if L in base_map]
+    base_b = [(L, base_map[L]) for L in range(526, 721) if L in base_map]
     callouts_b = [
         (528, 7.0585, "L=528: 7.06", 10, -14),
         (536, 6.5212, "L=536: +0.150", 10, -16),
         (566, 6.4549, "L=566: 6.455", -8, -20),
-        (589, 6.4326, "L=589: 6.433 (-596E)", 10, -22),
-        (651, 6.3517, "L=639–670: 10 new", 2, -32),
+        (589, 6.4326, "L=589: 6.433", 10, -22),
+        (719, 6.5380, "L=719: 6.538 (+0.24!)", -10, -22),
     ]
     bands_b = [
-        (537, 566, "#38bdf8", "Gap 537–566 (22)"),
+        (537, 566, "#38bdf8", "Gap 537–566 (25)"),
         (587, 607, "#a78bfa", "587–607 (17)"),
-        (639, 670, "#34d399", "639–670 (10)"),
+        (671, 720, "#34d399", "671–720 (50/50!)"),
     ]
     draw_panel(
         664, 112, 540, 476,
-        f"B. Long-Length Open-Gap &amp; Basin-Escape Breakthroughs ({len(pts_b)} lengths, L = 528–670)",
-        524, 675, 6.18, 7.36,
-        [530, 550, 570, 590, 610, 630, 650, 670],
+        f"B. Long-Length Breakthroughs ({len(pts_b)} lengths, L = 528–720)",
+        524, 725, 6.18, 7.36,
+        [530, 560, 590, 620, 650, 680, 710],
         [6.2, 6.4, 6.6, 6.8, 7.0, 7.2],
         pts_b, base_b, callouts_b, bands=bands_b,
     )

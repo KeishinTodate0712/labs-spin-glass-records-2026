@@ -1,7 +1,7 @@
 {
-  "title": "148 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines",
+  "title": "203 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines",
   "upload_type": "dataset",
-  "description": "v1.1.0 expands our pure-integer verified Low-Autocorrelation Binary Sequences (Bernasconi Ising spin glass) archive from 68 to 148 strictly audited lengths: 86 mid-length improvements across L = 200-449 (including 7 sequences with F > 9.0 such as L = 251 at F = 9.2730 and L = 240 at F = 9.1837, plus L = 256 at F = 8.7242 and L = 274 at F = 8.6713), 52 improvements across L = 528-607 (including 12 major v1.1.0 score upgrades up to -472 energy at L = 589 reaching F = 6.4326), and 10 new lengths across L = 639-670. Every sequence strictly improves on all checked 2026 published literature and an exhaustive per-length audit of 4,586,096 Legendre, Jacobi, and Jedwab-Katz-Schmidt character sequences. Includes zero-dependency O(L^2) pure-integer verifier, full methodological write-up, and reproducible C++/OpenMP and RTX 3080 CUDA solvers.",
+  "description": "v2.0.0 expands our pure-integer verified Low-Autocorrelation Binary Sequences (Bernasconi Ising spin glass) archive to 203 strictly audited lengths across L = 196-720 (88 mid-length improvements including 7 with F > 9.0, 25/30 in the L = 537-566 gap including JKS ++-- p=263 escapes at L = 543-545, 17 in L = 587-607, 10 in L = 639-670, and 50/50 complete sweep of L = 671-720 reaching F = 6.5380 at L = 719). Verified with zero dependencies by exact O(L^2) integer arithmetic against audited 2026 literature and 4,586,096 algebraic constructions per length.",
   "creators": [
     {
       "name": "Todate, Keishin"

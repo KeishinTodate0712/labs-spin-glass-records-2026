@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these verified LABS sequences, baseline audits, or solvers, please cite this work as below."
 type: dataset
-title: "148 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines"
-version: "1.1.0"
-date-released: "2026-12-05"
+title: "203 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines"
+version: "2.0.0"
+date-released: "2026-12-10"
 doi: "10.5281/zenodo.24863649"
 identifiers:
   - type: doi

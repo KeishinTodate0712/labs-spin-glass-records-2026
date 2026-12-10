@@ -1,12 +1,12 @@
-# 148 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines
+# 203 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863649.svg)](https://doi.org/10.5281/zenodo.24863649)
 
-**Discoverer / Author**: **Keishin Todate（戸舘 慧信）** · GitHub: [@KeishinTodate0712](https://github.com/KeishinTodate0712) · Release: **v1.1.0** (2026-12-05) · Zenodo Concept DOI: [`10.5281/zenodo.24863649`](https://doi.org/10.5281/zenodo.24863649)
+**Discoverer / Author**: **Keishin Todate（戸舘 慧信）** · GitHub: [@KeishinTodate0712](https://github.com/KeishinTodate0712) · Release: **v2.0.0** (2026-12-10) · Zenodo Concept DOI: [`10.5281/zenodo.24863649`](https://doi.org/10.5281/zenodo.24863649)
 
 ![Merit Factor Frontier](assets/labs_merit_factor_frontier.png)
 
-> **日本語サマリー（v1.1.0）**: 統計物理学（Bernasconi イジング・スピングラス模型）・量子計算ベンチマーク（QAOA）・レーダー/通信工学の有名難問 **LABS（低自己相関二値列）** において、2026年12月5日時点で調査・確認した主要公開論文（Dimitrov 2022, `borkob/git_labs`, ERK 2025, Vega A100 2026 `arXiv:2607.09688`, `mdayan8` 2026年10月 等）および **1長さあたり458万通りの Legendre / Jacobi / JKS `++--` 代数構成すべてを厳密に上回る、調査範囲での最良配列148本** を発見・純粋整数検証しました（v1.0.0 の68本から **+80新規長・既存12長の大幅スコア更新**）。依存ゼロの検証スクリプト `python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audited_baseline_2026.tsv` で数秒以内に全148本（誤差0件）を再現検証できます。
+> **日本語サマリー（v2.0.0）**: 統計物理学（Bernasconi イジング・スピングラス模型）・量子計算ベンチマーク（QAOA）・レーダー/通信工学の有名難問 **LABS（低自己相関二値列）** において、2026年12月時点で調査・確認した主要公開論文（Dimitrov 2022, `borkob/git_labs`, ERK 2025, Vega A100 2026 `arXiv:2607.09688`, `mdayan8` 2026年10月 等）および **1長さあたり458万通りの Legendre / Jacobi / JKS `++--` 代数構成すべてを厳密に上回る、調査範囲での最良配列203本（`L = 196–720`）** を発見・純粋整数検証しました（v1.1.0 の148本から **+55新規長・既存4長更新**：`L = 543–545` で JKS `++--` 壁を突破、`L = 671–720` を 50/50 完全制覇し `L = 719` で **$F = 6.5380$** に到達）。依存ゼロの検証スクリプト `python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audited_baseline_2026.tsv` で全203本（誤差0件）を再現検証できます。
 
 ---
 
@@ -90,7 +90,7 @@ python3 src/verify.py --check data/new_records_verified.tsv --baseline data/audi
 
 Expected output:
 ```text
-SUMMARY data/new_records_verified.tsv: rows=148, unique_L=148, errors=0, VERIFIED_IMPROVEMENTS=148
+SUMMARY data/new_records_verified.tsv: rows=203, unique_L=203, errors=0, VERIFIED_IMPROVEMENTS=203
 ```
 
 ---
@@ -350,13 +350,13 @@ All solvers were developed and executed on a single workstation (**AMD Ryzen 9 5
 If you use these verified sequences, audited baselines, or solvers in research, please cite:
 
 ```bibtex
-@dataset{todate2026labs148,
+@dataset{todate2026labs203,
   author       = {Todate, Keishin},
-  title        = {148 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines},
+  title        = {203 Verified Improvements Over Checked 2026 LABS (Bernasconi Spin Glass) Baselines},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.1.0},
+  version      = {2.0.0},
   doi          = {10.5281/zenodo.24863649},
   url          = {https://doi.org/10.5281/zenodo.24863649}
 }

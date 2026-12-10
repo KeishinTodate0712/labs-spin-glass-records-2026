@@ -39,22 +39,22 @@
 158	1467	8.508521	git_labs/2004-Knauer-original.txt
 159	1439	8.784225	git_labs/2004-Knauer-original.txt
 160	1504	8.510638	git_labs/2004-Knauer-original.txt
-161	1520	8.526645	git_labs/2004-Knauer-original.txt
+161	1512	8.571759	arXiv:1406.5301v6 energy table (E=1512); git_labs solver targets; Jedwab 2008 Fig 3
 162	1585	8.278864	git_labs/2004-Knauer-original.txt
 163	1529	8.688358	git_labs/2016-labs-skew.txt
 164	1594	8.436637	git_labs/2004-Knauer-original.txt
 165	1474	9.235075	git_labs/2004-Knauer-original.txt
 166	1591	8.659962	git_labs/2004-Knauer-original.txt
 167	1563	8.921625	git_labs/2016-labs-skew.txt
-168	1724	8.185615	git_labs/2004-Knauer-original.txt
+168	1620	8.711111	Knauer 2004 HTML
 169	1532	9.321475	git_labs/2016-labs-skew.txt
-170	1773	8.150028	git_labs/2004-Knauer-original.txt
+170	1693	8.535145	Knauer 2004 HTML
 171	1669	8.760036	arXiv:2210.15962 Table 1
 172	1634	9.052632	arXiv:2206.12070 new column
 173	1598	9.364518	git_labs/2016-labs-skew.txt
-174	1907	7.938123	git_labs/2004-Knauer-original.txt
+174	1699	8.909947	Knauer 2004 HTML
 175	1687	9.076763	git_labs/2016-labs-skew.txt
-176	1976	7.838057	git_labs/2004-Knauer-original.txt
+176	1780	8.701124	Knauer 2004 HTML
 177	1648	9.505158	git_labs/2016-labs-skew.txt
 178	1705	9.291496	arXiv:2206.12070 new column
 179	1761	9.097388	git_labs/2016-labs-skew.txt
@@ -66,6 +66,7 @@
 185	1932	8.857402	arXiv:2210.15962 Table 1
 186	2005	8.627431	arXiv:2206.12070 new column
 187	1973	8.861885	git_labs/2016-labs-skew.txt
+188	1970	8.970558	Knauer 2004 HTML
 189	1966	9.084690	git_labs/2016-labs-skew.txt
 190	1963	9.195110	arXiv:2206.12070 new column
 191	1903	9.585129	git_labs/2018-labs-skew.txt
@@ -552,3 +553,49 @@
 672	35939	6.282646	Legendre construction (rotated, periodically extended; computed here)
 673	36023	6.286664	Legendre construction (rotated, periodically extended; computed here)
 674	36080	6.295399	Legendre construction (rotated, periodically extended; computed here)
+675	36189	6.295076	Legendre 647 factor-mask=0 I 472
+676	36354	6.285086	Legendre 647 factor-mask=0 I 470
+677	36398	6.296074	Legendre 647 factor-mask=0 I 469
+678	36479	6.300666	Legendre 647 factor-mask=0 I 469
+679	36667	6.286866	Legendre 647 factor-mask=0 I 469
+680	36780	6.286025	Legendre 647 factor-mask=0 I 469
+681	36876	6.288114	Legendre 647 factor-mask=0 I 473
+682	36997	6.285969	Legendre 659 factor-mask=0 I 484
+683	37077	6.290814	Legendre 643 factor-mask=0 I 134
+684	37202	6.288049	Legendre 659 factor-mask=0 I 484
+685	37234	6.301029	Legendre 659 factor-mask=0 I 481
+686	37307	6.307074	Legendre 659 factor-mask=0 I 484
+687	37375	6.313967	Legendre 659 factor-mask=0 I 484
+688	37404	6.327452	Legendre 659 factor-mask=0 I 484
+689	37512	6.327589	Legendre 659 factor-mask=0 I 483
+690	37617	6.328256	Legendre 659 factor-mask=0 I 483
+691	37701	6.332471	Legendre 659 factor-mask=0 I 481
+692	37774	6.338540	Legendre 659 factor-mask=0 I 480
+693	37870	6.340758	Legendre 659 factor-mask=0 I 479
+694	37935	6.348175	Legendre 659 factor-mask=0 I 478
+695	38055	6.346407	Legendre 659 factor-mask=0 I 480
+696	38164	6.346505	Legendre 659 factor-mask=0 I 479
+697	38248	6.350777	Legendre 659 factor-mask=0 I 478
+698	38397	6.344298	Legendre 659 factor-mask=0 I 478
+699	38509	6.343985	Legendre 659 factor-mask=0 I 478
+700	38654	6.338283	Legendre 659 factor-mask=0 I 478
+701	38822	6.328899	Legendre 659 factor-mask=0 I 477
+702	38939	6.327897	modified-Legendre 661 factor-mask=1 I 140
+703	39111	6.318031	modified-Legendre 661 factor-mask=1 I 140
+704	39204	6.320988	Legendre 659 factor-mask=0 I 468
+705	39276	6.327337	Legendre 659 factor-mask=0 I 466
+706	39337	6.335460	Legendre 659 factor-mask=0 I 466
+707	39521	6.323840	Legendre 659 factor-mask=0 I 465
+708	39742	6.306477	Legendre 659 factor-mask=0 I 479
+709	39846	6.307798	Legendre 659 factor-mask=0 I 466
+710	39975	6.305191	Legendre 659 factor-mask=0 I 465
+711	40083	6.305928	Legendre 659 factor-mask=0 I 465
+712	40236	6.299632	Legendre 659 factor-mask=0 I 465
+713	40396	6.292319	Legendre 683 factor-mask=0 I 157
+714	40517	6.291137	Legendre 683 factor-mask=0 I 157
+715	40621	6.292620	Legendre 683 factor-mask=0 I 153
+716	40762	6.288406	Legendre 683 factor-mask=0 I 157
+717	40870	6.289320	Legendre 683 factor-mask=0 I 157
+718	40947	6.295016	Legendre 691 factor-mask=0 I 165
+719	41039	6.298411	Legendre 659 factor-mask=0 I 468
+720	41180	6.294318	Legendre 691 factor-mask=0 I 164

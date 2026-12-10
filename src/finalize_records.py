@@ -22,13 +22,15 @@ def load_strict_baseline() -> dict[int, tuple[int, float, str]]:
         if L not in ref or E < ref[L][0]:
             ref[L] = (E, F, src)
 
-    # 1. Existing audited baseline from v1.0.0
+    # 1. Existing audited baselines across L=121..720
     for rel in [
         "data/audited_baseline_2026.tsv",
         "data/sota_baseline_2026.tsv",
         "solvers/midlength/thresholds.tsv",
         "solvers/v11_mid_sweep/audited_mid_200_449.tsv",
         "solvers/v11_long_frontier/audited_long_525_670.tsv",
+        "solvers/v20_mid_deep/audited_mid_121_449.tsv",
+        "solvers/v20_ultralong/audited_ultralong_602_720.tsv",
     ]:
         p_path = os.path.join(ROOT, rel)
         if not os.path.exists(p_path):
@@ -44,14 +46,15 @@ def load_strict_baseline() -> dict[int, tuple[int, float, str]]:
                 L = int(p[0])
                 if len(p) >= 2 and p[1].isdigit():
                     src = p[3] if len(p) > 3 else os.path.basename(rel)
-                    if "v1.0.0" in src:
+                    if "v1.0" in src or "v1.1" in src:
                         continue
                     offer(L, int(p[1]), src)
 
-    # 2. Exhaustive 4.58M algebraic character sweeps (L=450..635 and L=631..670)
+    # 2. Exhaustive 4.58M algebraic character sweeps (L=450..720)
     for rel in [
         "solvers/audit_polish/character_final.tsv",
         "solvers/v11_long_frontier/char_631_670.tsv",
+        "solvers/v20_ultralong/char_671_720.tsv",
     ]:
         p_path = os.path.join(ROOT, rel)
         if not os.path.exists(p_path):
@@ -83,6 +86,11 @@ METHOD_NAMES = {
     "v11_mid_sweep": "C++ Multi-Step Continuation + 2-Flip/Wall-Slide",
     "wave2_cpu": "C++ 8-Thread Wave-2 Relaxed Continuation",
     "v11_long_frontier": "C++ 3-Flip/Run-Swap/Segment-Reversal + PT/Continuation",
+    "v20_mid_deep": "Astra-2 C++ Deep Compound-Move & Path-Relinking",
+    "v20_gap_domination": "Astra-4 C++ Compound Surgery & JKS-Basin Escape",
+    "v20_ultralong": "Astra-5 C++ 4-Lane Phase + Compound-Move Ultra-Long",
+    "v20_gpu_compound": "Astra-1 RTX 3080 Compound-Move CUDA",
+    "v20_vega_assault": "Astra-3 C++ Vega-Band Compound Assault",
 }
 
 
